@@ -1,5 +1,33 @@
 {
-  "Students": [],
+  "Students": [
+    {
+      "StudentID": "STU20260001",
+      "AdmissionDate": "2026-01-10",
+      "StudentName": "Rahul Kumar Nayak",
+      "FatherName": "Bikram Nayak",
+      "MotherName": "Sunita Nayak",
+      "DOB": "2004-06-15",
+      "Gender": "Male",
+      "Mobile": "9437123456",
+      "WhatsApp": "9437123456",
+      "Email": "rahul.nayak@example.com",
+      "Address": "At/PO - Tulasichoura, Baripada",
+      "District": "Mayurbhanj",
+      "PIN": "757003",
+      "Category": "OBC",
+      "Qualification": "+2 Science",
+      "CourseID": "CRS_NIELIT_O",
+      "BatchID": "",
+      "TotalCourseFee": 20800.0,
+      "NICTRegistrationNumber": "NICT2026-0001",
+      "ExternalRegistrationNumber": "NIELIT-2026-8899",
+      "StudentStatus": "Active",
+      "PhotoURL": "",
+      "DocumentFolderURL": "https://drive.google.com/drive/folders/STU20260001",
+      "CreatedAt": "2026-11-23T12:01:25.152964",
+      "UpdatedAt": "2026-11-23T12:01:25.156953"
+    }
+  ],
   "Courses": [
     {
       "CourseID": "CRS_NIELIT_O",
@@ -12,8 +40,8 @@
       "InstallmentAllowed": true,
       "Eligibility": "10+2 or ITI Certificate or Diploma",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_OKCL_OSCIT",
@@ -26,8 +54,8 @@
       "InstallmentAllowed": true,
       "Eligibility": "10th Standard / Matriculation",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_OKCL_OSCITA",
@@ -40,8 +68,8 @@
       "InstallmentAllowed": true,
       "Eligibility": "10th Standard / Matriculation",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_OKCL_OSCITAPLUS",
@@ -54,8 +82,8 @@
       "InstallmentAllowed": true,
       "Eligibility": "10+2 or equivalent",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_OKCL_OCOC",
@@ -68,8 +96,8 @@
       "InstallmentAllowed": false,
       "Eligibility": "Basic Computer Knowledge",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_NICT_DCA",
@@ -82,8 +110,8 @@
       "InstallmentAllowed": true,
       "Eligibility": "10th / Matriculation",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_NICT_PGDCA",
@@ -96,8 +124,8 @@
       "InstallmentAllowed": true,
       "Eligibility": "Graduation in any discipline",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_NICT_DPCS",
@@ -110,8 +138,8 @@
       "InstallmentAllowed": true,
       "Eligibility": "10+2 / Intermediate",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "CourseID": "CRS_NICT_DCOP",
@@ -124,13 +152,73 @@
       "InstallmentAllowed": true,
       "Eligibility": "10th / Matriculation",
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055",
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     }
   ],
-  "Admissions": [],
-  "Payments": [],
-  "FeeLedger": [],
+  "Admissions": [
+    {
+      "AdmissionID": "ADM_STU20260001",
+      "StudentID": "STU20260001",
+      "AdmissionDate": "2026-01-10",
+      "CourseID": "CRS_NIELIT_O",
+      "BatchID": "",
+      "CourseFee": 20800.0,
+      "AdmissionFee": 2000.0,
+      "Discount": 0.0,
+      "NetPayable": 20800.0,
+      "InitialPayment": 0.0,
+      "ReceiptNumber": "",
+      "AdmissionFormURL": "",
+      "PaymentReceiptURL": "",
+      "CreatedAt": "2026-11-23T12:01:25.152964"
+    }
+  ],
+  "Payments": [
+    {
+      "PaymentID": "PAY20260001",
+      "StudentID": "STU20260001",
+      "PaymentDate": "2026-01-10",
+      "ReceiptNumber": "RCP-2026-001",
+      "AmountPaid": 11000.0,
+      "PaymentMode": "UPI",
+      "TransactionReference": "UPI/6045001",
+      "CourseID": "CRS_NIELIT_O",
+      "Remarks": "",
+      "ReceiptImageURL": "",
+      "OCRConfidence": 1.0,
+      "VerifiedBy": "Staff",
+      "CreatedAt": "2026-11-23T12:01:25.165927"
+    },
+    {
+      "PaymentID": "PAY20260002",
+      "StudentID": "STU20260001",
+      "PaymentDate": "2026-02-15",
+      "ReceiptNumber": "RCP-2026-002",
+      "AmountPaid": 4000.0,
+      "PaymentMode": "Cash",
+      "TransactionReference": "CASH",
+      "CourseID": "CRS_NIELIT_O",
+      "Remarks": "",
+      "ReceiptImageURL": "",
+      "OCRConfidence": 1.0,
+      "VerifiedBy": "Staff",
+      "CreatedAt": "2026-11-23T12:01:25.171912"
+    }
+  ],
+  "FeeLedger": [
+    {
+      "LedgerID": "LED_STU20260001",
+      "StudentID": "STU20260001",
+      "CourseID": "CRS_NIELIT_O",
+      "TotalPayable": 20800.0,
+      "TotalPaid": 15000.0,
+      "OutstandingBalance": 5800.0,
+      "LastPaymentDate": "2026-02-15",
+      "PaymentStatus": "Partially Paid",
+      "UpdatedAt": "2026-11-23T12:01:25.171912"
+    }
+  ],
   "Batches": [
     {
       "BatchID": "BTC_001",
@@ -142,7 +230,7 @@
       "MaxStudents": 30,
       "CurrentStudents": 0,
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "BatchID": "BTC_002",
@@ -154,7 +242,7 @@
       "MaxStudents": 25,
       "CurrentStudents": 0,
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "BatchID": "BTC_003",
@@ -166,7 +254,7 @@
       "MaxStudents": 25,
       "CurrentStudents": 0,
       "Status": "Active",
-      "CreatedAt": "2026-11-23T10:51:25.232578"
+      "CreatedAt": "2026-11-23T12:01:25.148055"
     }
   ],
   "Users": [
@@ -179,8 +267,8 @@
       "Email": "admin@nictbaripada.org",
       "Role": "Admin",
       "Status": "Active",
-      "LastLogin": "2026-11-23T10:51:25.232578",
-      "CreatedAt": "2026-11-23T10:51:25.232578"
+      "LastLogin": "2026-11-23T12:01:25.148055",
+      "CreatedAt": "2026-11-23T12:01:25.148055"
     }
   ],
   "Documents": [],
@@ -191,21 +279,21 @@
       "SettingValue": "Nilachala Institute of Computer Technology (NICT)",
       "Description": "Full Institute Name",
       "Category": "General",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "SettingKey": "NEXT_REG_SEQ",
       "SettingValue": "1",
       "Description": "Registration Counter",
       "Category": "Registration",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     },
     {
       "SettingKey": "NEXT_RECEIPT_SEQ",
       "SettingValue": "1001",
       "Description": "Receipt Counter",
       "Category": "Fees",
-      "UpdatedAt": "2026-11-23T10:51:25.232578"
+      "UpdatedAt": "2026-11-23T12:01:25.148055"
     }
   ],
   "AuditLogs": []

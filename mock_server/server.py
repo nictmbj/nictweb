@@ -19,7 +19,7 @@ import re
 from datetime import datetime
 from urllib.parse import urlparse, parse_qs
 
-PORT = 8080
+PORT = int(os.environ.get("PORT", 8080))
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRONTEND_DIR = os.path.join(BASE_DIR, "src", "frontend")
 DB_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "db_store.json")
@@ -208,6 +208,8 @@ class RequestHandler(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         parsed = urlparse(self.path)
+        if parsed.path in ["/", "/index.html"]:
+            self.path = "/Index.html"
         if parsed.path == "/api":
             params = parse_qs(parsed.query)
             action = params.get("action", ["ping"])[0]

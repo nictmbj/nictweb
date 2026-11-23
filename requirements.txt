@@ -1,0 +1,3 @@
+# NICT STUDENT360 dependencies
+# The application uses Python 3 standard library modules (http.server, json, socketserver, hashlib, urllib)
+# No external pip packages are strictly required.
