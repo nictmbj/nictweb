@@ -1,0 +1,99 @@
+/*
+ * NICT STUDENT360 – Print Stylesheet
+ * Optimized for Official NICT Payment Receipts and Student Profile Sheets
+ */
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt;
+    margin: 0;
+    padding: 0;
+  }
+
+  .sidebar,
+  .top-header,
+  .btn,
+  .scanner-controls,
+  .camera-container,
+  .modal-close,
+  .modal-footer,
+  .toast-container,
+  .no-print {
+    display: none !important;
+  }
+
+  .main-wrapper {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+
+  .content-area {
+    padding: 0 !important;
+  }
+
+  .printable-receipt-card {
+    border: 2px solid #000000 !important;
+    padding: 24px !important;
+    margin: 20px auto !important;
+    max-width: 700px !important;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  .receipt-header {
+    text-align: center;
+    border-bottom: 2px double #000000;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+  }
+
+  .receipt-header h1 {
+    font-size: 18pt;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .receipt-header p {
+    font-size: 10pt;
+    margin: 2px 0;
+  }
+
+  .receipt-title {
+    font-size: 13pt;
+    font-weight: 700;
+    text-decoration: underline;
+    text-align: center;
+    margin: 14px 0;
+  }
+
+  .receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+  }
+
+  .receipt-table th, .receipt-table td {
+    border: 1px solid #333333;
+    padding: 8px 12px;
+    font-size: 11pt;
+  }
+
+  .receipt-signatures {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+
+  .signature-line {
+    border-top: 1px solid #000000;
+    width: 180px;
+    text-align: center;
+    padding-top: 6px;
+    font-size: 10pt;
+    font-weight: 600;
+  }
+}
