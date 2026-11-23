@@ -50,6 +50,7 @@ Tulasichoura, Takatpur, Baripada, Mayurbhanj, Odisha – 757003.
 - [x] Created `src/frontend/js/courses.js` with Course Master management.
 - [x] Created `src/frontend/js/reports.js` with dynamic reports and CSV downloading.
 - [x] Created `mock_server/server.py` local HTTP emulator for testing and previewing without external dependencies.
+- [x] Configured Render deployment infrastructure (`render.yaml`, `Procfile`, `requirements.txt`, dynamic `$PORT` binding).
 - [x] Created unit test suite (`test_fee_engine.py`, `test_duplicate_prevention.py`, `test_id_generator.py`, `test_ocr_parser.py`, `test_integration_flow.py`).
 - [x] Verified all 21 test cases passing.
 - [x] Created `README.md`, `PROJECT_STATUS.md`, and `CHANGELOG.md`.
