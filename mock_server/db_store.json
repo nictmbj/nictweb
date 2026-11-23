@@ -1,0 +1,212 @@
+{
+  "Students": [],
+  "Courses": [
+    {
+      "CourseID": "CRS_NIELIT_O",
+      "CourseCode": "NIELIT-O",
+      "CourseName": "NIELIT O LEVEL",
+      "Category": "NIELIT",
+      "DurationMonths": 12,
+      "TotalFee": 20800,
+      "AdmissionFee": 2000,
+      "InstallmentAllowed": true,
+      "Eligibility": "10+2 or ITI Certificate or Diploma",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_OKCL_OSCIT",
+      "CourseCode": "OS-CIT",
+      "CourseName": "OKCL OS-CIT",
+      "Category": "OKCL",
+      "DurationMonths": 3,
+      "TotalFee": 4000,
+      "AdmissionFee": 1000,
+      "InstallmentAllowed": true,
+      "Eligibility": "10th Standard / Matriculation",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_OKCL_OSCITA",
+      "CourseCode": "OS-CIT-A",
+      "CourseName": "OKCL OS-CIT A",
+      "Category": "OKCL",
+      "DurationMonths": 6,
+      "TotalFee": 9000,
+      "AdmissionFee": 1500,
+      "InstallmentAllowed": true,
+      "Eligibility": "10th Standard / Matriculation",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_OKCL_OSCITAPLUS",
+      "CourseCode": "OS-CIT-A+",
+      "CourseName": "OKCL OS-CIT A+",
+      "Category": "OKCL",
+      "DurationMonths": 12,
+      "TotalFee": 19000,
+      "AdmissionFee": 2000,
+      "InstallmentAllowed": true,
+      "Eligibility": "10+2 or equivalent",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_OKCL_OCOC",
+      "CourseCode": "OKCL-OCOC",
+      "CourseName": "OKCL OCOC",
+      "Category": "OKCL",
+      "DurationMonths": 2,
+      "TotalFee": 5000,
+      "AdmissionFee": 1000,
+      "InstallmentAllowed": false,
+      "Eligibility": "Basic Computer Knowledge",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_NICT_DCA",
+      "CourseCode": "NICT-DCA",
+      "CourseName": "Diploma in Computer Applications (DCA)",
+      "Category": "NICT",
+      "DurationMonths": 6,
+      "TotalFee": 6500,
+      "AdmissionFee": 1000,
+      "InstallmentAllowed": true,
+      "Eligibility": "10th / Matriculation",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_NICT_PGDCA",
+      "CourseCode": "NICT-PGDCA",
+      "CourseName": "Post Graduate Diploma in Computer Applications (PGDCA)",
+      "Category": "NICT",
+      "DurationMonths": 12,
+      "TotalFee": 14500,
+      "AdmissionFee": 2000,
+      "InstallmentAllowed": true,
+      "Eligibility": "Graduation in any discipline",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_NICT_DPCS",
+      "CourseCode": "NICT-DPCS",
+      "CourseName": "Diploma in Professional Computer Software (DPCS)",
+      "Category": "NICT",
+      "DurationMonths": 6,
+      "TotalFee": 7500,
+      "AdmissionFee": 1500,
+      "InstallmentAllowed": true,
+      "Eligibility": "10+2 / Intermediate",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "CourseID": "CRS_NICT_DCOP",
+      "CourseCode": "NICT-DCOP",
+      "CourseName": "Diploma in Computer Office Publishing (DCOP)",
+      "Category": "NICT",
+      "DurationMonths": 6,
+      "TotalFee": 6000,
+      "AdmissionFee": 1000,
+      "InstallmentAllowed": true,
+      "Eligibility": "10th / Matriculation",
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    }
+  ],
+  "Admissions": [],
+  "Payments": [],
+  "FeeLedger": [],
+  "Batches": [
+    {
+      "BatchID": "BTC_001",
+      "BatchName": "Morning Batch A (07:00 AM - 09:00 AM)",
+      "CourseID": "CRS_NIELIT_O",
+      "StartDate": "2026-01-10",
+      "EndDate": "2026-12-31",
+      "Timing": "07:00 AM - 09:00 AM",
+      "MaxStudents": 30,
+      "CurrentStudents": 0,
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "BatchID": "BTC_002",
+      "BatchName": "Mid-day Batch B (10:00 AM - 12:00 PM)",
+      "CourseID": "CRS_OKCL_OSCIT",
+      "StartDate": "2026-02-01",
+      "EndDate": "2026-04-30",
+      "Timing": "10:00 AM - 12:00 PM",
+      "MaxStudents": 25,
+      "CurrentStudents": 0,
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "BatchID": "BTC_003",
+      "BatchName": "Afternoon Batch C (02:00 PM - 04:00 PM)",
+      "CourseID": "CRS_NICT_DCA",
+      "StartDate": "2026-01-15",
+      "EndDate": "2026-07-15",
+      "Timing": "02:00 PM - 04:00 PM",
+      "MaxStudents": 25,
+      "CurrentStudents": 0,
+      "Status": "Active",
+      "CreatedAt": "2026-11-23T10:51:25.232578"
+    }
+  ],
+  "Users": [
+    {
+      "UserID": "USR_001",
+      "Username": "admin",
+      "PasswordHash": "10e790e251e00c66190d941af161ceacff854342b82f4b9f77b9a217547281e0",
+      "Salt": "nict_salt_demo",
+      "FullName": "NICT Administrator",
+      "Email": "admin@nictbaripada.org",
+      "Role": "Admin",
+      "Status": "Active",
+      "LastLogin": "2026-11-23T10:51:25.232578",
+      "CreatedAt": "2026-11-23T10:51:25.232578"
+    }
+  ],
+  "Documents": [],
+  "Notifications": [],
+  "Settings": [
+    {
+      "SettingKey": "INSTITUTE_NAME",
+      "SettingValue": "Nilachala Institute of Computer Technology (NICT)",
+      "Description": "Full Institute Name",
+      "Category": "General",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "SettingKey": "NEXT_REG_SEQ",
+      "SettingValue": "1",
+      "Description": "Registration Counter",
+      "Category": "Registration",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    },
+    {
+      "SettingKey": "NEXT_RECEIPT_SEQ",
+      "SettingValue": "1001",
+      "Description": "Receipt Counter",
+      "Category": "Fees",
+      "UpdatedAt": "2026-11-23T10:51:25.232578"
+    }
+  ],
+  "AuditLogs": []
+}
