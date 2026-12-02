@@ -1,0 +1,137 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  extensions = [postgis]
+}
+
+model Airport {
+  id          Int                                   @id @default(autoincrement())
+  icao        String                                @unique @db.VarChar(8)
+  iata        String?                               @db.VarChar(4)
+  name        String
+  city        String?
+  country     String                                @db.VarChar(4)
+  region      String?
+  latitude    Float
+  longitude   Float
+  elevationFt Int?
+  type        String
+  scheduled   Boolean                               @default(false)
+  geom        Unsupported("geometry(Point, 4326)")?
+  createdAt   DateTime                              @default(now())
+  updatedAt   DateTime                              @updatedAt
+
+  favouritedBy FavouriteAirport[]
+
+  @@index([iata])
+  @@index([name])
+  @@index([city])
+  @@index([country])
+  @@index([latitude, longitude])
+}
+
+model Airline {
+  id       Int     @id @default(autoincrement())
+  icao     String  @unique @db.VarChar(4)
+  iata     String? @db.VarChar(3)
+  name     String
+  callsign String?
+  country  String?
+  logoUrl  String?
+
+  @@index([iata])
+  @@index([name])
+}
+
+model AircraftMetadata {
+  icao24       String   @id @db.VarChar(8)
+  registration String?
+  manufacturer String?
+  model        String?
+  typecode     String?
+  operator     String?
+  operatorIcao String?
+  source       String
+  fetchedAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([registration])
+  @@index([operatorIcao])
+}
+
+model FlightPositionHistory {
+  id           BigInt                                @id @default(autoincrement())
+  icao24       String                                @db.VarChar(8)
+  callsign     String?                               @db.VarChar(16)
+  latitude     Float
+  longitude    Float
+  altitudeM    Float?
+  velocityMs   Float?
+  headingDeg   Float?
+  verticalRate Float?
+  onGround     Boolean?
+  source       String
+  geom         Unsupported("geometry(Point, 4326)")?
+  observedAt   DateTime                              @default(now())
+
+  @@index([icao24, observedAt(sort: Desc)])
+  @@index([callsign])
+}
+
+model SavedFlight {
+  id          Int      @id @default(autoincrement())
+  clientId    String   @default("default") @db.VarChar(64)
+  icao24      String   @db.VarChar(8)
+  callsign    String?  @db.VarChar(16)
+  flightIata  String?  @db.VarChar(16)
+  airlineName String?
+  depAirport  String?  @db.VarChar(8)
+  arrAirport  String?  @db.VarChar(8)
+  notes       String?
+  createdAt   DateTime @default(now())
+
+  @@unique([clientId, icao24])
+  @@index([clientId])
+}
+
+model FavouriteAirport {
+  id          Int      @id @default(autoincrement())
+  clientId    String   @default("default") @db.VarChar(64)
+  airportIcao String   @db.VarChar(8)
+  airport     Airport  @relation(fields: [airportIcao], references: [icao], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+
+  @@unique([clientId, airportIcao])
+  @@index([clientId])
+}
+
+model SearchHistory {
+  id          Int      @id @default(autoincrement())
+  clientId    String   @default("default") @db.VarChar(64)
+  query       String
+  searchType  String   @default("flight")
+  matchedIcao String?  @db.VarChar(8)
+  callsign    String?  @db.VarChar(16)
+  airlineName String?
+  routeLabel  String?
+  searchedAt  DateTime @default(now())
+
+  @@index([clientId, searchedAt(sort: Desc)])
+}
+
+model ApiIngestionLog {
+  id            Int      @id @default(autoincrement())
+  provider      String
+  status        String
+  aircraftCount Int      @default(0)
+  latencyMs     Int?
+  message       String?
+  recordedAt    DateTime @default(now())
+
+  @@index([provider, recordedAt(sort: Desc)])
+}

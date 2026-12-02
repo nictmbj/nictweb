@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: skytrack-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: skytrack
+      POSTGRES_PASSWORD: skytrack_dev_password
+      POSTGRES_DB: skytrack
+    ports:
+      - "5432:5432"
+    volumes:
+      - skytrack_pgdata:/var/lib/postgresql/data
+
+volumes:
+  skytrack_pgdata:
